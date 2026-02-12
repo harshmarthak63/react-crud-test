@@ -1,0 +1,62 @@
+body {
+  padding: 0px;
+  margin: 0px;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-rows: 100px 1fr;
+  height: 100vh;
+  gap: 15px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.toolbar {
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.content {
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.themeBtn {
+  background: white;
+  border: none;
+}
+
+.gridCmp {
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.tabContent {
+  border: 1px solid black;
+  display: grid;
+  grid-template-rows: 50px 50px 1fr 50px;
+  gap: 15px;
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+}
+
+.wrapRowDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  gap: 20%
+}
